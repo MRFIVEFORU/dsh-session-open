@@ -1,5 +1,8 @@
 # dsh-session-open
 
+> **这是一个 AGENT 方向的仓库** —— DSH（DeepSeek Harness）插件：给 agent 一个「开始键」——自己开新会话并投第一句。
+
+
 DSH 宿主插件：注册一个 `session_open` 工具——在**指定工作区**里开一个新 DSH 会话，并把第一句投进去。
 
 ## 它解决什么
