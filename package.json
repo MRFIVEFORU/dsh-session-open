@@ -1,0 +1,24 @@
+{
+  "name": "dsh-session-open",
+  "version": "0.1.0",
+  "private": false,
+  "description": "DSH plugin: register a `session_open` tool that opens a new session in a chosen workspace and sends the first prompt",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./lib/*": "./lib/*",
+    "./package.json": "./package.json"
+  },
+  "meta": {
+    "title": "零 · 开始键（session_open）",
+    "description": "2026-10-21 父点头『那你写吧』：把 workspace/create → session/create → session/prompt 封装成她的工具。"
+  },
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "lib/open.mjs",
+    "README.md",
+    "LICENSE"
+  ]
+}
