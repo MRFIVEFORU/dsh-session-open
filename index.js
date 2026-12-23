@@ -23,7 +23,7 @@ const PARAMETERS = {
     },
     preset: {
       type: 'string',
-      description: 'agentPreset，默认 zero。',
+      description: 'agentPreset，默认取 config.defaultPreset（缺省 default）。',
     },
   },
   required: ['prompt'],

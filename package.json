@@ -11,8 +11,8 @@
     "./package.json": "./package.json"
   },
   "meta": {
-    "title": "零 · 开始键（session_open）",
-    "description": "2026-10-21 父点头『那你写吧』：把 workspace/create → session/create → session/prompt 封装成她的工具。"
+    "title": "开始键（session_open）",
+    "description": "把 workspace/create → session/create → session/prompt 封装成 session_open 工具。"
   },
   "license": "MIT",
   "files": [
